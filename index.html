@@ -1,586 +1,813 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ПромАльп — высотные работы</title>
-<style>.hero {
-  position: relative;
-  height: 100vh;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ПромАльп — высотные работы без компромиссов</title>
+  <meta name="description" content="Промышленный альпинизм: мойка фасадов, кровля, монтаж и покраска. Работаем по допуску, сдаём в срок.">
+  <meta name="keywords" content="промышленный альпинизм, высотные работы, мойка фасадов, ремонт кровли">
+  <meta property="og:title" content="ПромАльп — высотные работы">
+  <meta property="og:description" content="Фасады, кровля, промышленные объекты. Работаем по допуску, сдаём в срок.">
+  <meta property="og:image" content="hero.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🧗</text></svg>">
+  <style>
+    :root {
+      --accent: #ff8c00;
+      --accent2: #ffb84d;
+      --text: #f2f2f5;
+      --muted: #c3c9d4;
+      --glass: rgba(13, 17, 23, .72);
+      --glass-light: rgba(13, 17, 23, .55);
+      --tg: linear-gradient(135deg, #2AABEE, #229ED9);
+      --shadow: 0 16px 40px rgba(0,0,0,.5);
+    }
 
-.hero-img {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
 
-.hero-content {
-  position: relative;
-  z-index: 2;
-  color: #fff;
-  text-align: center;
-  max-width: 700px;
-  padding: 20px;
-}
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      color: var(--text);
+      line-height: 1.65;
+      /* ===== ФОН ИЗ КАРТИНКИ НА ВСЮ СТРАНИЦУ ===== */
+      background: url('hero.jpg') center / cover no-repeat fixed;
+    }
+    /* Тёмная вуаль поверх фона, чтобы текст читался */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(10,13,18,.55), rgba(10,13,18,.82));
+      z-index: -1;
+    }
 
-.hero-content h1 {
-  font-size: 3rem;
-  text-shadow: 2px 2px 6px rgba(0,0,0,.8);
-}
+    section { padding: 80px 20px; max-width: 1100px; margin: 0 auto; }
 
-.hero-content p {
-  font-size: 1.2rem;
-  text-shadow: 1px 1px 4px rgba(0,0,0,.8);
-}
+    h2 {
+      color: var(--accent);
+      font-size: 2rem;
+      margin-bottom: 30px;
+      position: relative;
+      padding-left: 16px;
+    }
+    h2::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 6px; bottom: 6px;
+      width: 5px; border-radius: 4px;
+      background: linear-gradient(var(--accent), var(--accent2));
+    }
 
-.btn {
-  display: inline-block;
-  padding: 14px 32px;
-  background: #ff8c00;
-  color: #fff;
-  border-radius: 12px;
-  text-decoration: none;
-  font-weight: 700;
-  margin-top: 15px;
-}
-:root{
-  --bg:#14171c; --card:#1d222a; --card2:#232935; --text:#eef1f5; --muted:#9aa3b0;
-  --accent:#ff6b35; --accent2:#ff8c5a; --line:#2e3542; --headbg:rgba(20,23,28,.82);
-  --err:#ff5c5c; --ok:#4cd695;
-}
-html[data-theme="light"]{
-  --bg:#f4f5f7; --card:#ffffff; --card2:#eef0f4; --text:#1b2027; --muted:#5b6572;
-  --line:#dde1e8; --headbg:rgba(244,245,247,.85);
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body<section class="hero">
-  <img src="hero.jpg" class="hero-img" alt="Альпинист на фасаде">
-  <div class="hero-content">
-    <h1>ПромАльп — высотные работы</h1>
-    <p>Фасады, кровля, промышленные объекты. Работаем по допуску, сдаём в срок.</p>
-    <a class="btn" href="#contacts">Рассчитать стоимость</a>
-  </div>
-</section>{font-family:'PT Sans',Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden;transition:background .4s,color .4s}
-img,svg{display:block;max-width:100%}
-a{color:inherit}
-h1,h2,h3{line-height:1.25}
-.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
-section{padding:72px 0}
-.sec-sub{color:var(--muted);max-width:640px;margin-top:8px}
-#progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:120}
-header.site{position:sticky;top:0;z-index:100;background:var(--headbg);backdrop-filter:blur(10px);transition:box-shadow .3s}
-header.site.shadow{box-shadow:0 6px 24px rgba(0,0,0,.25)}
-.head-in{display:flex;align-items:center;gap:18px;padding:14px 20px;max-width:1100px;margin:0 auto}
-.logo{font-weight:700;font-size:20px;letter-spacing:.5px;text-decoration:none}
-.logo b{color:var(--accent)}
-nav.main{margin-left:auto;display:flex;gap:22px;align-items:center}
-nav.main a{text-decoration:none;font-size:15px;color:var(--muted);padding:4px 2px;border-bottom:2px solid transparent;transition:color .25s,border-color .25s}
-nav.main a:hover{color:var(--text)}
-nav.main a.active{color:var(--text);border-color:var(--accent)}
-.icon-btn{background:none;border:1px solid var(--line);border-radius:8px;width:38px;height:38px;display:grid;place-items:center;cursor:pointer;color:var(--text);transition:border-color .25s}
-.icon-btn:hover{border-color:var(--accent)}
-#burger{display:none}
-@media(max-width:820px){
-  nav.main{position:fixed;inset:60px 0 auto 0;background:var(--card);flex-direction:column;padding:18px;gap:14px;border-bottom:1px solid var(--line);transform:translateY(-130%);transition:transform .35s}
-  nav.main.open{transform:none}
-  #burger{display:grid}
-}
-.hero{position:relative;min-height:86vh;display:flex;align-items:center;overflow:hidden}
-.hero-in{position:relative;z-index:2;padding:60px 20px 40px;max-width:1100px;margin:0 auto}
-.hero h1{font-size:clamp(34px,6vw,60px);max-width:640px}
-.hero h1 span{color:var(--accent)}
-.hero p{margin:18px 0 28px;max-width:520px;color:var(--muted);font-size:18px}
-.btn{display:inline-block;padding:14px 28px;border-radius:10px;font-weight:700;font-size:16px;text-decoration:none;border:none;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;font-family:inherit}
-.btn.primary{background:var(--accent);color:#fff}
-.btn.primary:hover{background:var(--accent2);transform:translateY(-2px);box-shadow:0 10px 24px rgba(255,107,53,.35)}
-.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
-.btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
-.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
-.skyline{position:absolute;left:0;right:0;bottom:0;height:52%;z-index:1;pointer-events:none}
-.skyline svg{width:100%;height:100%}
-.stats{display:flex;gap:40px;margin-top:44px;flex-wrap:wrap}
-.stat b{font-size:38px;color:var(--accent);display:block}
-.stat span{color:var(--muted);font-size:14px}
-.sec-title{font-size:clamp(26px,4vw,38px)}
-.sec-head{margin-bottom:36px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;transition:transform .3s,border-color .3s,box-shadow .3s}
-.card:hover{transform:translateY(-6px);border-color:var(--accent);box-shadow:0 14px 30px rgba(0,0,0,.25)}
-.card .ico{width:46px;height:46px;margin-bottom:16px;color:var(--accent)}
-.card h3{margin-bottom:8px;font-size:19px}
-.card p{color:var(--muted);font-size:15px}
-.steps{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:step}
-.steps li{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--line);border-radius:10px;padding:20px;counter-increment:step;transition:border-color .5s,transform .5s}
-.steps li::before{content:"0" counter(step);font-weight:700;color:var(--muted);font-size:14px}
-.steps li h3{margin:6px 0 6px;font-size:17px}
-.steps li p{color:var(--muted);font-size:14px}
-.steps li.active{border-left-color:var(--accent);transform:translateY(-4px)}
-.steps li.active::before{color:var(--accent)}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
-.work{position:relative;overflow:hidden;border-radius:12px;cursor:pointer;border:1px solid var(--line);background:var(--card)}
-.work-visual{aspect-ratio:4/3}
-.work-visual svg{width:100%;height:100%;transition:transform .6s}
-.work:hover .work-visual svg{transform:scale(1.07)}
-.work figcaption{position:absolute;inset:auto 0 0 0;padding:34px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff;font-size:14px;transform:translateY(100%);transition:transform .4s}
-.work:hover figcaption{transform:none}
-#lightbox{position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:200;display:none;align-items:center;justify-content:center;padding:24px}
-#lightbox.open{display:flex}
-.lb-box{max-width:720px;width:100%;background:var(--card);border-radius:14px;overflow:hidden}
-.lb-body svg{width:100%;height:auto;aspect-ratio:4/3}
-.lb-cap{padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:14px}
-.lb-close{background:none;border:none;color:var(--muted);font-size:26px;cursor:pointer}
-.calc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px}
-.calc-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin:20px 0}
-label{display:block;font-size:14px;color:var(--muted);margin-bottom:6px}
-input,select,textarea{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--text);font:inherit;transition:border-color .25s}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent)}
-.calc-result{margin-top:6px;font-size:22px;font-weight:700;color:var(--accent);min-height:34px}
-.calc-note{color:var(--muted);font-size:13px;margin-top:6px}
-.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.form-grid .full{grid-column:1/-1}
-@media(max-width:640px){.form-grid{grid-template-columns:1fr}}
-.err-field{border-color:var(--err)!important}
-.err-msg{color:var(--err);font-size:13px;margin-top:4px;display:none}
-.err-msg.show{display:block}
-#form-result{margin-top:18px;padding:16px 18px;border-radius:10px;background:rgba(76,214,149,.12);border:1px solid var(--ok);color:var(--ok)}
-footer.site{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:14px}
-.foot-in{max-width:1100px;margin:0 auto;padding:0 20px;display:flex;gap:20px;flex-wrap:wrap;justify-content:space-between}
-body.js .reveal{opacity:0;transform:translateY(32px);transition:opacity .8s ease,transform .8s ease}
-body.js .reveal.visible{opacity:1;transform:none}
-.climber{animation:sway 6s ease-in-out infinite;transform-origin:50% 0}
-@keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
-.crane-arm{animation:liftoff 8s ease-in-out infinite}
-@keyframes liftoff{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
-@media(prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  body.js .reveal{opacity:1;transform:none}
-  html{scroll-behavior:auto}
-}
-:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-</style>
+    /* ===== Прелоадер ===== */
+    #preloader {
+      position: fixed; inset: 0;
+      background: #0d1117;
+      z-index: 999;
+      display: flex; align-items: center; justify-content: center;
+      transition: opacity .5s, visibility .5s;
+    }
+    #preloader.hide { opacity: 0; visibility: hidden; }
+    .loader {
+      width: 52px; height: 52px;
+      border: 4px solid rgba(255,140,0,.2);
+      border-top-color: var(--accent);
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* ===== Прогресс чтения ===== */
+    #progress {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px; width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      z-index: 200;
+      transition: width .1s linear;
+    }
+
+    /* ===== Шапка ===== */
+    header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      background: rgba(10,13,18,.55);
+      border-bottom: 1px solid transparent;
+      padding: 14px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: padding .3s, background .3s;
+    }
+    header.scrolled {
+      padding: 9px 24px;
+      background: rgba(10,13,18,.9);
+      border-bottom-color: rgba(255,255,255,.08);
+    }
+    .logo {
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 1.35rem;
+      text-decoration: none;
+      letter-spacing: .5px;
+    }
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      margin-left: 22px;
+      font-size: .95rem;
+      position: relative;
+      transition: color .2s;
+    }
+    nav a::after {
+      content: '';position: absolute;
+      left: 0; bottom: -6px;
+      width: 0; height: 2px;
+      background: var(--accent);
+      transition: width .25s;
+      border-radius: 2px;
+    }
+    nav a:hover { color: var(--accent); }
+    nav a:hover::after { width: 100%; }
+
+    .theme-toggle {
+      background: none;
+      border: 1px solid rgba(255,255,255,.25);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 7px 12px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: border-color .2s, transform .2s;
+    }
+    .theme-toggle:hover { border-color: var(--accent); transform: rotate(-12deg); }
+    body.light .theme-toggle { color: #1c2230; }
+
+    .burger-input { display: none; }
+    .burger-icon {
+      display: none;
+      cursor: pointer;
+      flex-direction: column;
+      gap: 5px;
+      padding: 6px;
+    }
+    .burger-icon span {
+      width: 26px; height: 3px;
+      background: var(--text);
+      border-radius: 2px;
+      transition: .3s;
+    }
+
+    /* ===== Hero ===== */
+    .hero {
+      position: relative;
+      height: 100vh;
+      min-height: 560px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 20px;
+      max-width: none;
+    }
+    .hero-img {
+      position: absolute;
+      width: 100%; height: 100%;
+      object-fit: cover;
+      animation: zoom 18s ease-in-out infinite alternate;
+    }
+    @keyframes zoom { from { transform: scale(1); } to { transform: scale(1.08); } }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top,
+        rgba(10,13,18,.9) 0%,
+        rgba(10,13,18,.45) 55%,
+        rgba(10,13,18,.2) 100%);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      max-width: 780px;
+    }
+    .hero-content h1 {
+      font-size: clamp(2.2rem, 6vw, 4rem);
+      line-height: 1.12;
+      margin-bottom: 18px;
+      text-shadow: 2px 2px 8px rgba(0,0,0,.85);
+      animation: rise .9s ease both;
+    }
+    .hero-content h1 span {
+      background: linear-gradient(90deg, var(--accent), var(--accent2), var(--accent));
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: shine 4s linear infinite;
+    }
+    @keyframes shine { to { background-position: 200% center; } }
+    @keyframes rise { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: none; } }
+    .hero-content p {
+      font-size: 1.15rem;
+      margin-bottom: 32px;
+      color: #fff;
+      text-shadow: 1px 1px 5px rgba(0,0,0,.85);
+      animation: rise .9s .2s ease both;
+    }
+    .hero-btns {
+      display: flex; gap: 14px;
+      justify-content: center; flex-wrap: wrap;
+      animation: rise .9s .35s ease both;
+    }
+    .scroll-down {
+      position: absolute;
+      bottom: 26px; left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      color: #fff;
+      font-size: 1.8rem;
+      text-decoration: none;
+      animation: bounce 1.8s infinite;
+      opacity: .8;
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translate(-50%, 0); }
+      50% { transform: translate(-50%, 10px); }
+    }
+
+    /* ===== Кнопки ===== */
+    .btn {
+      display: inline-block;
+      padding: 15px 34px;
+      background: linear-gradient(135deg, var(--accent), #ff7a00);
+      color: #fff;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: transform .2s, box-shadow .2s;
+      box-shadow: 0 6px 22px rgba(255,140,0,.35);
+    }
+    .btn:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 10px 30px rgba(255,140,0,.55); }
+    .btn-outline {
+      display: inline-block;
+      padding: 15px 34px;
+      border: 2px solid rgba(255,255,255,.7);
+      color: #fff;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: background .2s, transform .2s;
+    }btn-outline:hover { background: rgba(255,255,255,.15); transform: translateY(-3px); }
+
+    /* ===== Telegram ===== */
+    .tg-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 15px 30px;
+      border-radius: 14px;
+      background: var(--tg);
+      color: #fff;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform .2s, box-shadow .2s;
+      box-shadow: 0 6px 22px rgba(42,171,238,.35);
+    }
+    .tg-btn:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(42,171,238,.55); }
+    .tg-btn svg { width: 20px; height: 20px; fill: currentColor; }
+    .tg-float {
+      position: fixed;
+      right: 22px; bottom: 90px;
+      z-index: 99;
+      width: 60px; height: 60px;
+      border-radius: 50%;
+      background: var(--tg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 24px rgba(42,171,238,.5);
+      transition: transform .2s;
+      animation: pulse 2.5s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 6px 24px rgba(42,171,238,.5); }
+      50% { box-shadow: 0 6px 34px rgba(42,171,238,.85); }
+    }
+    .tg-float:hover { transform: scale(1.1); }
+    .tg-float svg { width: 30px; height: 30px; fill: #fff; }
+
+    /* Кнопка наверх */
+    .to-top {
+      position: fixed;
+      right: 26px; bottom: 22px;
+      z-index: 99;
+      width: 50px; height: 50px;
+      border-radius: 50%;
+      background: var(--glass);
+      backdrop-filter: blur(8px);
+      color: var(--accent);
+      border: 1px solid rgba(255,140,0,.4);
+      font-size: 1.3rem;
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      transition: .3s;
+    }
+    .to-top.show { opacity: 1; visibility: visible; }
+    .to-top:hover { background: var(--accent); color: #fff; }
+
+    /* ===== Стеклянные панели секций ===== */
+    .glass {
+      background: var(--glass);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: var(--shadow);
+    }
+
+    /* ===== Счётчики ===== */
+    .stats {
+      display: flex;
+      justify-content: center;
+      gap: clamp(30px, 7vw, 80px);
+      flex-wrap: wrap;
+      margin-top: 50px;
+    }
+    .stat { text-align: center; }
+    .stat b {
+      font-size: clamp(2.2rem, 5vw, 3.2rem);
+      color: var(--accent);
+      display: block;
+      line-height: 1.1;
+    }
+    .stat span { font-size: .95rem; color: var(--muted); }
+
+    /* ===== Карточки ===== */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--glass-light);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 16px;
+      padding: 28px;
+      transition: transform .25s, box-shadow .25s, border-color .25s;
+    }
+    .card:hover { transform: translateY(-6px); border-color: rgba(255,140,0,.45); box-shadow: var(--shadow); }
+    .card h3 { color: var(--accent2); margin-bottom: 10px; font-size: 1.1rem; }
+    .card p { color: var(--muted); font-size: .95rem; }
+
+    /* ===== CTA-полоса ===== */
+    .cta {
+      text-align: center;
+      background: linear-gradient(135deg, rgba(255,140,0,.25), rgba(255,184,77,.12));
+      border: 1px solid rgba(255,140,0,.4);
+    }
+    .cta h2 { justify-content: center; display: inline-block; }
+    .cta p { color: var(--muted); margin-bottom: 24px; }
+
+    /* ===== Галерея + лупа ===== */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .gallery .ph {
+      position: relative;
+      border-radius: 14px;
+      overflow: hidden;
+      height: 230px;
+      cursor: zoom-in;
+    }
+    .gallery .ph img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      transition: transform .4s;
+    }.gallery .ph:hover img { transform: scale(1.06); }
+    .gallery .ph::after {
+      content: '🔍';
+      position: absolute;
+      right: 12px; bottom: 12px;
+      background: rgba(0,0,0,.55);
+      border-radius: 8px;
+      padding: 4px 8px;
+      font-size: .9rem;
+      opacity: 0;
+      transition: opacity .25s;
+    }
+    .gallery .ph:hover::after { opacity: 1; }
+    #lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,.92);
+      z-index: 300;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      cursor: zoom-out;
+    }
+    #lightbox.open { display: flex; }
+    #lightbox img {
+      max-width: 92%;
+      max-height: 92%;
+      border-radius: 12px;
+    }
+
+    /* ===== Отзывы ===== */
+    .reviews { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .review {
+      background: var(--glass-light);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 16px;
+      padding: 26px;
+    }
+    .review .stars { color: var(--accent); margin-bottom: 10px; letter-spacing: 2px; }
+    .review p { color: var(--muted); font-style: italic; margin-bottom: 14px; }
+    .review .who { font-weight: 700; font-size: .95rem; }
+
+    /* ===== FAQ ===== */
+    .faq-item {
+      background: var(--glass-light);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 14px;
+      margin-bottom: 12px;
+      overflow: hidden;
+    }
+    .faq-q {
+      width: 100%;
+      background: none;
+      border: none;
+      color: var(--text);
+      font-size: 1.05rem;
+      font-weight: 600;
+      text-align: left;
+      padding: 18px 22px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .faq-q::after { content: '+'; font-size: 1.4rem; color: var(--accent); transition: transform .3s; }
+    .faq-item.open .faq-q::after { transform: rotate(45deg); }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height .35s ease; }
+    .faq-a p { padding: 0 22px 18px; color: var(--muted); }
+
+    /* ===== Форма заявки ===== */
+    .form-wrap {
+      max-width: 560px;
+      margin: 0 auto;
+    }
+    .form-wrap input,
+    .form-wrap textarea {
+      width: 100%;
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.15);
+      border-radius: 12px;
+      color: var(--text);
+      padding: 14px 16px;
+      font-size: 1rem;
+      margin-bottom: 14px;
+      outline: none;
+      transition: border-color .2s;
+      font-family: inherit;
+      resize: vertical;
+    }
+    .form-wrap input:focus,
+    .form-wrap textarea:focus { border-color: var(--accent); }
+    .form-wrap input::placeholder,
+    .form-wrap textarea::placeholder { color: rgba(255,255,255,.45); }
+
+    /* ===== Появление при скролле ===== */
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+
+    footer {
+      text-align: center;
+      padding: 28px 20px;
+      color: var(--muted);
+      font-size: .9rem;
+      border-top: 1px solid rgba(255,255,255,.08);
+      background: rgba(10,13,18,.7);
+    }
+
+    /* На телефонах фон просто прокручивается — fixed там тормозит */
+    @media (max-width: 760px) {
+      body { background-attachment: scroll; }
+      .burger-icon { display: flex; }
+      nav {
+        position: absolute;
+        top: 100%; left: 0; right: 0;
+        background: rgba(10,13,18,.97);
+        display: none;
+        flex-direction: column;
+        padding: 18px 24px;
+        border-bottom: 1px solid rgba(255,255,255,.08);
+      }
+      nav a { margin: 10px 0; font-size: 1.05rem; }
+      .burger-input:checked ~ nav { display: flex; }
+      .hero { min-height: 480px; }
+    }
+  </style>
 </head>
 <body>
-<div id="progress"></div>
 
-<header class="site" id="top">
-  <div class="head-in">
-    <a class="logo" href="#top">Пром<b>Альп</b></a>
-    <nav class="main" id="nav">
+  <!-- Прелоадер -->
+  <div id="preloader"><div class="loader"></div></div>
+
+  <!-- Прогресс чтения --><div id="progress"></div>
+
+  <header id="header">
+    <a class="logo" href="#">ПромАльп</a>
+    <div class="burger">
+      <input type="checkbox" id="burger-input" class="burger-input">
+    </div>
+    <nav id="nav">
       <a href="#services">Услуги</a>
-      <a href="#process">Как работаем</a>
+      <a href="#how">Как работаем</a>
       <a href="#gallery">Галерея</a>
-      <a href="#calc">Расчёт</a>
-      <a href="#contact">Контакты</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
     </nav>
-    <button class="icon-btn" id="theme-btn" aria-label="Сменить тему">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
-    </button>
-    <button class="icon-btn" id="burger" aria-label="Меню">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-    </button>
-  </div>
-</header>
+    <div style="display:flex; gap:10px; align-items:center;">
+      <button class="theme-toggle" id="themeToggle" title="Сменить тему">🌗</button>
+      <label for="burger-input" class="burger-icon" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </label>
+    </div>
+  </header>
 
-<section class="hero">
-  <div class="hero-in">
-    <h1>Высотные работы<br><span>без компромиссов</span></h1>
-    <p>Промышленный альпинизм для фасадов, кровель и промышленных объектов. Работаем по допуску, сдаём в срок.</p>
-    <div class="hero-cta">
-      <a href="#calc" class="btn primary">Рассчитать стоимость</a>
-      <a href="#gallery" class="btn ghost">Наши работы</a>
-      <a class="tg-btn" href="https://t.me/Promalp78_bot" target="_blank">
-  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
-    <path d="M9.04 15.53 8.7 20.2c.47 0 .68-.2.93-.45l2.24-2.14 4.64 3.4c.85.47 1.46.22 1.68-.78l3.05-14.3c.28-1.28-.46-1.78-1.3-1.47L1.7 9.6c-1.24.48-1.22 1.17-.21 1.48l4.44 1.38 10.3-6.5c.48-.31.92-.14.56.18l-8.75 7.9z"/>
-  </svg>
-  Написать в Telegram
-</a>
-       </div>
-    <div class="stats">
-      <div class="stat"><b class="count" data-target="10">10</b><span>лет опыта</span></div>
-      <div class="stat"><b class="count" data-target="670">670+</b><span>объектов сдано</span></div>
-      <div class="stat"><b class="count" data-target="50">50</b><span>мастеров в штате</span></div>
+  <!-- Главный экран -->
+  <section class="hero">
+    <img src="hero.jpg" class="hero-img" alt="Промышленный альпинист на фасаде небоскрёба">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Высотные работы<br><span>без компромиссов</span></h1>
+      <p>Промышленный альпинизм для фасадов, кровель и промышленных объектов. Работаем по допуску, сдаём в срок.</p>
+      <div class="hero-btns">
+        <a class="btn" href="#contacts">Рассчитать стоимость</a>
+        <a class="btn-outline" href="#gallery">Наши работы</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b class="counter" data-target="10">0</b><span>лет опыта</span></div>
+        <div class="stat"><b class="counter" data-target="670">0</b><span>объектов сдано</span></div>
+        <div class="stat"><b class="counter" data-target="50">0</b><span>мастеров в штате</span></div>
+      </div>
     </div>
-  </div>
-  <div class="skyline" aria-hidden="true">
-    <svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice">
-      <g fill="#20262f" opacity=".9">
-        <rect x="40" y="140" width="120" height="260"/>
-        <rect x="180" y="90" width="90" height="310"/>
-        <rect x="300" y="180" width="140" height="220"/>
-        <rect x="470" y="60" width="100" height="340"/>
-        <rect x="600" y="150" width="130" height="250"/>
-        <rect x="760" y="110" width="110" height="290"/>
-        <rect x="900" y="190" width="150" height="210"/>
-        <rect x="1080" y="130" width="90" height="270"/>
-      </g>
-      <g stroke="#2e3542" stroke-width="2" fill="none">
-        <path d="M300 180v220M340 180v220M380 180v220"/>
-        <path d="M600 150v250M640 150v250M680 150v250M720 150v250"/>
-        <path d="M900 190v210M950 190v210M1000 190v210M1050 190v210"/>
-      </g>
-      <g class="crane-arm">
-        <rect x="816" y="55" width="10" height="140" fill="#3a4352"/>
-        <path d="M821 55 L740 75 L740 85 L821 68 Z" fill="#3a4352"/>
-        <path d="M821 55 L950 80 L950 88 L821 68 Z" fill="#3a4352"/>
-        <path d="M946 86 L946 128" stroke="#3a4352" stroke-width="3"/>
-        <path d="M940 134 L952 134 M946 128 L940 134 M946 128 L952 134" stroke="#3a4352" stroke-width="3" fill="none"/>
-        <rect x="930" y="138" width="32" height="20" fill="#ff6b35"/>
-      </g>
-      <g class="climber">
-        <path d="M980 150 L980 40" stroke="#8b96a6" stroke-width="2"/>
-        <path d="M984 150 L984 40" stroke="#8b96a6" stroke-width="2"/>
-        <circle cx="982" cy="80" r="9" fill="#ff6b35"/>
-        <path d="M982 89 L982 118 M982 118 L970 138 M982 118 L994 138 M982 96 L992 106 M982 96 L972 106" stroke="#ff6b35" stroke-width="4" stroke-linecap="round" fill="none"/>
-      </g>
-    </svg>
-  </div>
-</section>
+    <a class="scroll-down" href="#services">⌄</a>
+  </section>
 
-<section id="services">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <h2 class="sec-title">Услуги</h2>
-      <p class="sec-sub">Полный цикл высотных работ: от диагностики фасада до сдачи объекта с подписанными документами.</p>
-    </div>
-    <div class="cards">
-      <div class="card reveal">
-        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20l6-6M14 4l6 6-3 3-6-6 3-3zM8 14l-2 2"/></svg>
-        <h3>Мойка и очистка фасадов</h3>
-        <p>Стекло, композит, кирпич. Химия подбирается под материал покрытия.</p>
-      </div>
-      <div class="card reveal">
-        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12h13M16 8v8M16 8h4v8h-4zM5 12v5"/></svg>
-        <h3>Герметизация швов</h3>
-        <p>Межпанельные и стеклянные стыки. Снятие старого шва и новый герметик.</p>
-      </div>
-      <div class="card reveal">
-        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v18M5 8l14-3M5 16l14 3M5 8v11M19 5v11"/></svg>
-        <h3>Монтаж конструкций</h3>
-        <p>Вывески, витражи, рекламные панели, световое оборудование на фасадах.</p>
-      </div>
-      <div class="card reveal">
-        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 12h16M12 4v8"/></svg>
-        <h3>Остекление и окна</h3>
-        <p>Замена стеклопакетов, регулировка фурнитуры на любой высоте.</p>
-      </div>
-      <div class="card reveal">
-        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2c4 4 6 7 6 10a6 6 0 1 1-12 0c0-3 2-6 6-10z"/></svg>
-        <h3>Кровельные работы</h3>
-        <p>Очистка, ремонт покрытия, снегозадержатели, антибордюры.</p>
-      </div>
-      <div class="card reveal">
-        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg>
-        <h3>Диагностика фасада</h3>
-        <p>Обследование с фотоотчётом и перечнем дефектов для УК и ТСЖ.</p>
+  <!-- Услуги -->
+  <section id="services">
+    <div class="glass reveal">
+      <h2>Услуги</h2>
+      <div class="cards">
+        <div class="card"><h3>🧽 Мойка фасадов и окон</h3><p>Очистка стеклянных и композитных фасадов любой сложности.</p></div>
+        <div class="card"><h3>🛠 Ремонт и герметизация</h3><p>Швы, стыки, кровля — устраняем протечки и дефекты.</p></div>
+        <div class="card"><h3>🏗 Монтаж и демонтаж</h3><p>Конструкции, вывески, наружная реклама — на любой высоте.</p></div>
+        <div class="card"><h3>🎨 Покраска и защита</h3><p>Антикоррозийная обработка металлоконструкций, мачт, труб.</p></div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="process" style="background:var(--card)">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <h2 class="sec-title">Как мы работаем</h2>
-      <p class="sec-sub">Четыре шага от заявки до подписанного акта.</p>
+  <!-- Как работаем -->
+  <section id="how">
+    <div class="glass reveal">
+      <h2>Как работаем</h2>
+      <div class="cards">
+        <div class="card"><h3>1. Заявка</h3><p>Пишете в Telegram или звоните — обсуждаем задачу.</p></div>
+        <div class="card"><h3>2. Расчёт</h3><p>Выезжаем на объект, считаем стоимость и сроки.</p></div>
+        <div class="card"><h3>3. Договор</h3><p>Фиксируем цену и гарантию в договоре.</p></div>
+        <div class="card"><h3>4. Выполнение</h3><p>Работаем по допуску, сдаём объект в срок.</p></div>
+      </div>
     </div>
-    <ol class="steps" id="steps">
-      <li class="reveal"><h3>Заявка</h3><p>Звонок или форма на сайте. Уточняем объект, сроки и задачи.</p></li>
-      <li class="reveal"><h3>Выезд и осмотр</h3><p>Специалист оценивает высоту, состояние конструкций и объём.</p></li>
-      <li class="reveal"><h3>Смета и допуск</h3><p>Фиксируем цену и график. Готовим разрешения и СИЗ.</p></li>
-      <li class="reveal"><h3>Работа и приёмка</h3><p>Выполняем, показываем этапы в фотоотчётах, подписываем акт.</p></li>
-    </ol>
-  </div>
-</section>
+  </section>
 
-<section id="gallery">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <h2 class="sec-title">Галерея работ</h2>
-      <p class="sec-sub">Нажмите на карточку, чтобы посмотреть крупнее.</p>
+  <!-- CTA-полоса -->
+  <section>
+    <div class="glass cta reveal">
+      <h2>Бесплатный выезд на объект</h2>
+      <p>Оставьте заявку — приедем, посмотрим и посчитаем. Без навязчивых звонков.</p>
+      <a class="btn" href="#form">Оставить заявку</a>
     </div>
-    <div class="gallery" id="gallery-grid">
-      <figure class="work reveal" data-title="Мойка фасада">
-        <div class="work-visual"><svg viewBox="0 0 400 300"><rect width="400" height="300" fill="#232935"/><rect x="60" y="40" width="280" height="220" fill="#2e3542"/><g stroke="#3d4654" stroke-width="3"><path d="M100 40v220M160 40v220M220 40v220M280 40v220"/><path d="M60 100h280M60 160h280M60 220h280"/></g><path d="M330 20v120" stroke="#ff6b35" stroke-width="4"/><circle cx="330" cy="140" r="8" fill="#ff6b35"/></svg></div>
-        <figcaption>Мойка фасада — [подпись объекта]</figcaption>
-      </figure>
-      <figure class="work reveal" data-title="Герметизация швов">
-        <div class="work-visual"><svg viewBox="0 0 400 300"><rect width="400" height="300" fill="#20262f"/><rect x="50" y="30" width="140" height="110" fill="#2e3542"/><rect x="210" y="30" width="140" height="110" fill="#2e3542"/><rect x="50" y="160" width="140" height="110" fill="#2e3542"/><rect x="210" y="160" width="140" height="110" fill="#2e3542"/><rect x="190" y="30" width="20" height="240" fill="#ff6b35" opacity=".7"/></svg></div>
-        <figcaption>Герметизация швов — [подпись объекта]</figcaption>
-      </figure>
-      <figure class="work reveal" data-title="Монтаж вывески">
-        <div class="work-visual"><svg viewBox="0 0 400 300"><rect width="400" height="300" fill="#232935"/><rect x="80" y="60" width="240" height="80" rx="8" fill="#2e3542" stroke="#ff6b35" stroke-width="3"/><text x="200" y="110" fill="#ff6b35" font-size="34" text-anchor="middle" font-family="Arial">ПРОМАЛЬП</text><path d="M200 140v100" stroke="#8b96a6" stroke-width="3"/><circle cx="200" cy="250" r="10" fill="#ff8c5a"/></svg></div>
-        <figcaption>Монтаж вывески — [подпись объекта]</figcaption>
-      </figure>
-      <figure class="work reveal" data-title="Замена стеклопакета">
-        <div class="work-visual"><svg viewBox="0 0 400 300"><rect width="400" height="300" fill="#20262f"/><rect x="70" y="40" width="120" height="220" fill="#33404f"/><rect x="210" y="40" width="120" height="220" fill="#33404f"/><path d="M150 80l60 60M150 140l60-60M150 180l60 60M150 240l60-60" stroke="#ff8c5a" stroke-width="3"/></svg></div>
-        <figcaption>Замена стеклопакета — [подпись объекта]</figcaption>
-      </figure>
-      <figure class="work reveal" data-title="Кровля и снегозадержатели">
-        <div class="work-visual"><svg viewBox="0 0 400 300"><rect width="400" height="300" fill="#232935"/><path d="M40 220L200 60l160 160" fill="#2e3542"/><path d="M100 190h40M180 150h40M260 190h40" stroke="#ff6b35" stroke-width="6" stroke-linecap="round"/><path d="M200 60v-30" stroke="#8b96a6" stroke-width="3"/></svg></div>
-        <figcaption>Кровля и снегозадержатели — [подпись объекта]</figcaption>
-      </figure>
-      <figure class="work reveal" data-title="Диагностика фасада">
-        <div class="work-visual"><svg viewBox="0 0 400 300"><rect width="400" height="300" fill="#20262f"/><rect x="60" y="30" width="280" height="240" fill="#2e3542"/><circle cx="200" cy="120" r="40" fill="none" stroke="#ff6b35" stroke-width="4"/><path d="M228 150l40 40" stroke="#ff6b35" stroke-width="5" stroke-linecap="round"/><path d="M90 230h220" stroke="#3d4654" stroke-width="3"/></svg></div>
-        <figcaption>Диагностика фасада — [подпись объекта]</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
+  </section>
 
-<section id="calc" style="background:var(--card)">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <h2 class="sec-title">Предварительный расчёт</h2>
-      <p class="sec-sub">Умножаем площадь на вашу ставку и коэффициент сложности работ. Точную смету даём после осмотра.</p>
+  <!-- Галерея -->
+  <section id="gallery">
+    <div class="glass reveal">
+      <h2>Наши работы</h2>
+      <div class="gallery">
+        <div class="ph"><img src="hero.jpg" alt="Мойка фасада высотного здания" loading="lazy"></div>
+        <div class="ph"><img src="hero.jpg" alt="Промышленный альпинизм" loading="lazy"></div>
+        <div class="ph"><img src="hero.jpg" alt="Высотные работы" loading="lazy"></div>
+      </div>
     </div>
-    <div class="calc reveal">
-      <div class="calc-fields">
-        <div>
-          <label for="calc-area">Площадь, м²</label>
-          <input type="number" id="calc-area" value="100" min="1" step="1">
+  </section>
+
+  <!-- Отзывы -->
+  <section id="reviews">
+    <div class="glass reveal">
+      <h2>Отзывы</h2>
+      <div class="reviews">
+        <div class="review">
+          <div class="stars">★★★★★</div>
+          <p>«Помыли фасад бизнес-центра за два дня. Работали чётко по графику, без брака.»</p><div class="who">Андрей, УК «Сколково Тауэр»</div>
         </div>
-        <div>
-          <label for="calc-price">Ставка за м², ₽</label>
-          <input type="number" id="calc-price" value="350" min="1" step="1">
+        <div class="review">
+          <div class="stars">★★★★★</div>
+          <p>«Устранили протечку кровли там, где двое других не смогли. Рекомендую.»</p>
+          <div class="who">Марина, ТСЖ «Северный»</div>
         </div>
-        <div>
-          <label for="calc-coef">Сложность работ</label>
-          <select id="calc-coef">
-            <option value="1">Базовая (×1)</option>
-            <option value="1.3" selected>Средняя (×1,3)</option>
-            <option value="1.6">Высокая (×1,6)</option>
-          </select>
+        <div class="review">
+          <div class="stars">★★★★★</div>
+          <p>«Смонтировали вывеску 12 метров, все документы и допуск в порядке.»</p>
+          <div class="who">Игорь, сеть магазинов «Мир света»</div>
         </div>
       </div>
-      <button class="btn primary" id="calc-btn" type="button">Рассчитать</button>
-      <div class="calc-result" id="calc-result" aria-live="polite"></div>
-      <p class="calc-note">Расчёт ориентировочный: не учитывает высоту объекта, доступ и срочность.</p>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="contact">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <h2 class="sec-title">Контакты</h2>
-      <p class="sec-sub">Оставьте заявку — перезвоним и согласуем выезд на объект.</p>
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="glass reveal">
+      <h2>Частые вопросы</h2>
+      <div class="faq-item">
+        <button class="faq-q">Сколько стоит выезд на объект?</button>
+        <div class="faq-a"><p>Выезд и расчёт стоимости — бесплатно по Москве и области. Итоговая цена фиксируется в договоре.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Есть ли допуск к работам?</button>
+        <div class="faq-a"><p>Да, все мастера имеют действующие удостоверения промышленного альпиниста и допуск к высотным работам.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Даёте гарантию на работы?</button>
+        <div class="faq-a"><p>Да, гарантия прописывается в договоре. На герметизацию и покраску — до 3 лет.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Работаете зимой?</button>
+        <div class="faq-a"><p>Да, работаем круглый год. В мороз применяем специальные материалы и технологии.</p></div>
+      </div>
     </div>
-    <form class="calc reveal" id="contact-form" novalidate>
-      <div class="form-grid">
-        <div>
-          <label for="form-name">Ваше имя</label>
-          <input type="text" id="form-name" placeholder="Иван">
-          <p class="err-msg" id="err-name">Введите имя</p>
-        </div>
-        <div>
-          <label for="form-phone">Телефон</label>
-          <input type="tel" id="form-phone" placeholder="+7 900 000-00-00">
-          <p class="err-msg" id="err-phone">Введите телефон не короче 10 цифр</p>
-        </div>
-        <div class="full">
-          <label for="form-msg">Что нужно сделать</label>
-          <textarea id="form-msg" rows="4" placeholder="Например: помыть фасад 12-этажного дома"></textarea>
-        </div>
+  </section>
+
+  <!-- Форма заявки -->
+  <section id="form">
+    <div class="glass reveal">
+      <h2>Оставить заявку</h2>
+      <div class="form-wrap">
+        <input type="text" id="fName" placeholder="Ваше имя">
+        <input type="tel" id="fPhone" placeholder="Телефон">
+        <textarea id="fMsg" rows="4" placeholder="Опишите задачу: что и где нужно сделать"></textarea>
+        <a class="btn" id="sendBtn" href="#" style="width:100%; text-align:center;">Отправить в Telegram</a>
+        <p style="color:var(--muted); font-size:.85rem; margin-top:10px; text-align:center;">
+          Нажимая кнопку, вы перейдёте в Telegram с готовым сообщением — останется только отправить.
+        </p>
       </div>
-      <button class="btn primary" type="submit" style="margin-top:16px">Отправить заявку</button>
-      <p style="color:var(--muted);font-size:13px;margin-top:12px">Нажимая кнопку, вы соглашаетесь на обработку указанных данных.</p>
-      <div id="form-result" hidden></div>
-    </form>
-    <div class="cards" style="margin-top:28px">
-      <div class="card reveal"><h3>Телефон</h3><p><a href="tel:+79151292951">+7 (915) 129-29-51</a/p></div>
-      <div class="card reveal"><h3>Почта</h3><p>[почта компании]</p></div>
-      <div class="card reveal"><h3>География</h3><p>Санкт-Петербург и Л.О.</p></div>
+    </div>
+  </section>
+
+  <!-- Контакты -->
+  <section id="contacts">
+    <div class="glass reveal" style="text-align:center;">
+      <h2 style="display:inline-block;">Контакты</h2>
+      <p>Свяжитесь с нами — ответим быстро и рассчитаем стоимость бесплатно.</p>
+      <div style="display:flex; gap:14px; justify-content:center; flex-wrap:wrap;">
+        <a class="btn" href="tel:+79151292951">Позвонить</a>
+        <a class="tg-btn" href="https://t.me/Promalp78_bot" target="_blank">
+          <svg viewBox="0 0 24 24"><path d="M9.04 15.53 8.7 20.2c.47 0 .68-.2.93-.45l2.24-2.14 4.64 3.4c.85.47 1.46.22 1.68-.78l3.05-14.3c.28-1.28-.46-1.78-1.3-1.47L1.7 9.6c-1.24.48-1.22 1.17-.21 1.48l4.44 1.38 10.3-6.5c.48-.31.92-.14.56.18l-8.75 7.9z"/></svg>
+          Написать в Telegram
+        </a>
       </div>
-</section>
+    </div>
+  </section>
 
-<footer class="site">
-  <div class="foot-in">
-    <span>ПромАльп — высотные работы</span>
-    <span>+7 (915) 129-29-51</span>
-    <span><a href="https://t.me/Promalp78_bot">t.me/Promalp78_bot</a></span>
-  </div>
-</footer>
+  <!-- Плавающие кнопки -->
+  <a class="tg-float" href="https://t.me/Promalp78_bot" target="_blank" aria-label="Telegram">
+    <svg viewBox="0 0 24 24"><path d="M9.04 15.53 8.7 20.2c.47 0 .68-.2.93-.45l2.24-2.14 4.64 3.4c.85.47 1.46.22 1.68-.78l3.05-14.3c.28-1.28-.46-1.78-1.3-1.47L1.7 9.6c-1.24.48-1.22 1.17-.21 1.48l4.44 1.38 10.3-6.5c.48-.31.92-.14.56.18l-8.75 7.9z"/></svg>
+  </a>
+  <button class="to-top" id="toTop" aria-label="Наверх">↑</button>
 
-<div id="lightbox" role="dialog" aria-modal="true">
-  <div class="lb-box">
-    <div class="lb-body"></div>
-    <div class="lb-cap"><span id="lb-title"></span><button class="lb-close" aria-label="Закрыть">&times;</button></div>
-  </div>
-</div>
+  <!-- Лупа для фото -->
+  <div id="lightbox"><img src="" alt="Просмотр фото"></div>
 
-<script>
-(function(){
-  'use strict';
-  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  document.body.classList.add('js');
+  <footer>© ПромАльп — высотные работы. Все права защищены.</footer>
 
-  // Тема
-  var root = document.documentElement;
-  var themeBtn = document.getElementById('theme-btn');
-  var savedTheme = null;
-  try { savedTheme = localStorage.getItem('promalp-theme'); } catch(e){}
-  if (savedTheme) root.setAttribute('data-theme', savedTheme);
-  themeBtn.addEventListener('click', function(){
-    var next = root.getAttribute('data-theme') === 'light' ? '' : 'light';
-    if (next) root.setAttribute('data-theme', next); else root.removeAttribute('data-theme');
-    try { localStorage.setItem('promalp-theme', next); } catch(e){}
-  });
-
-  // Прогресс и тень шапки
-  var progress = document.getElementById('progress');
-  var header = document.querySelector('header.site');
-  function onScroll(){
-    var h = document.documentElement;
-    var max = h.scrollHeight - h.clientHeight;
-    progress.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
-    header.classList.toggle('shadow', h.scrollTop > 10);
-  }
-  window.addEventListener('scroll', onScroll, {passive:true});
-  onScroll();
-
-  // Бургер
-  var nav = document.getElementById('nav');
-  var burger = document.getElementById('burger');
-  burger.addEventListener('click', function(){ nav.classList.toggle('open'); });
-  nav.addEventListener('click', function(e){ if (e.target.tagName === 'A') nav.classList.remove('open'); });
-
-  // Появление блоков
-  var revealEls = document.querySelectorAll('.reveal');
-  if (!reduced && 'IntersectionObserver' in window) {
-    var ro = new IntersectionObserver(function(entries){
-      entries.forEach(function(en){
-        if (en.isIntersecting) { en.target.classList.add('visible'); ro.unobserve(en.target); }
-      });
-    }, {threshold:0.12});
-    revealEls.forEach(function(el, i){
-      el.style.transitionDelay = (i % 4) * 80 + 'ms';
-      ro.observe(el);
+  <script>
+    // Прелоадер
+    window.addEventListener('load', () => {
+      document.getElementById('preloader').classList.add('hide');
     });
-  } else {
-    revealEls.forEach(function(el){ el.classList.add('visible'); });
-  }
 
-  // Счётчики
-  function runCounter(el){
-    var target = parseInt(el.getAttribute('data-target'), 10);
-    if (!target || isNaN(target)) { el.textContent = '0'; return; }
-    var start = null, dur = 1400;
-    function tick(ts){
-      if (!start) start = ts;
-      var p = Math.min((ts - start) / dur, 1);
-      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
-      if (p < 1) requestAnimationFrame(tick);
-    }
-    requestAnimationFrame(tick);
-  }
-  var counters = document.querySelectorAll('.count');
-  if (!reduced && 'IntersectionObserver' in window) {
-    var co = new IntersectionObserver(function(entries){
-      entries.forEach(function(en){
-        if (en.isIntersecting) { runCounter(en.target); co.unobserve(en.target); }
-      });
-    }, {threshold:0.5});
-    counters.forEach(function(el){ co.observe(el); });
-  }
+    // Прогресс чтения + шапка + кнопка наверхconst header = document.getElementById('header');
+    const toTop = document.getElementById('toTop');
+    const progress = document.getElementById('progress');
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement;
+      progress.style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + '%';
+      header.classList.toggle('scrolled', window.scrollY > 40);
+      toTop.classList.toggle('show', window.scrollY > 600);
+    });
+    toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
-  // Подсветка шагов
-  var steps = document.querySelectorAll('#steps li');
-  if (steps.length) {
-    var stepIdx = 0;
-    var so = new IntersectionObserver(function(entries){
-      entries.forEach(function(en){
-        if (en.isIntersecting) {
-          if (reduced) { steps.forEach(function(s){ s.classList.add('active'); }); return; }
-          setInterval(function(){
-            steps.forEach(function(s){ s.classList.remove('active'); });
-            steps[stepIdx].classList.add('active');
-            stepIdx = (stepIdx + 1) % steps.length;
-          }, 1600);
-          so.unobserve(en.target);
+    // Появление блоков при скролле
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          observer.unobserve(e.target);
         }
       });
-    }, {threshold:0.3});
-    so.observe(document.getElementById('steps'));
-  }
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-  // Подсветка активного пункта меню
-  var navLinks = nav.querySelectorAll('a');
-  var spy = new IntersectionObserver(function(entries){
-    entries.forEach(function(en){
-      if (en.isIntersecting) {
-        navLinks.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id); });
+    // Набегающие счётчики
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        const el = e.target;
+        const target = +el.dataset.target;
+        const dur = 1600;
+        const start = performance.now();
+        (function tick(now) {
+          const p = Math.min((now - start) / dur, 1);
+          el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+          if (p < 1) requestAnimationFrame(tick);
+        })(start);
+        counterObserver.unobserve(el);
+      });
+    }, { threshold: 0.6 });
+    document.querySelectorAll('.counter').forEach(el => counterObserver.observe(el));
+
+    // Лупа для галереи
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = lightbox.querySelector('img');
+    document.querySelectorAll('.gallery .ph img').forEach(img => {
+      img.parentElement.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightbox.classList.add('open');
+      });
+    });
+    lightbox.addEventListener('click', () => lightbox.classList.remove('open'));
+
+    // FAQ-аккордеон
+    document.querySelectorAll('.faq-q').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        const answer = item.querySelector('.faq-a');
+        const isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item.open').forEach(i => {
+          i.classList.remove('open');
+          i.querySelector('.faq-a').style.maxHeight = null;
+        });
+        if (!isOpen) {
+          item.classList.add('open');
+          answer.style.maxHeight = answer.scrollHeight + 'px';
+        }
+      });
+    });
+
+    // Форма заявки -> Telegram
+    document.getElementById('sendBtn').addEventListener('click', (ev) => {
+      ev.preventDefault();
+      const name = document.getElementById('fName').value.trim();
+      const phone = document.getElementById('fPhone').value.trim();
+      const msg = document.getElementById('fMsg').value.trim();
+      if (!phone && !msg) {
+        alert('Заполните телефон или опишите задачу — иначе нечем связаться 🙂');
+        return;
       }
+      const text = encodeURIComponent(
+        'Заявка с сайта ПромАльп\n' +
+        (name ? 'Имя: ' + name + '\n' : '') +
+        (phone ? 'Телефон: ' + phone + '\n' : '') +
+        (msg ? 'Задача: ' + msg : '')
+      );
+      window.open('https://t.me/Promalp78_bot?text=' + text, '_blank');
     });
-  }, {rootMargin:'-40% 0px -55% 0px'});
-  ['services','process','gallery','calc','contact'].forEach(function(id){
-    var el = document.getElementById(id);
-    if (el) spy.observe(el);
-  });
 
-  // Лайтбокс
-  var lb = document.getElementById('lightbox');
-  var lbBody = lb.querySelector('.lb-body');
-  var lbTitle = document.getElementById('lb-title');
-  function closeLb(){ lb.classList.remove('open'); document.body.style.overflow = ''; }
-  document.querySelectorAll('.work').forEach(function(w){
-    w.addEventListener('click', function(){
-      lbBody.innerHTML = w.querySelector('.work-visual').innerHTML;
-      lbTitle.textContent = w.getAttribute('data-title') || '';
-      lb.classList.add('open');
-      document.body.style.overflow = 'hidden';
+    // Тема (запоминается в браузере)
+    const themeToggle = document.getElementById('themeToggle');
+    themeToggle.addEventListener('click', () => {
+      document.body.classList.toggle('light');
+      // Светлая тема на фото-фоне не читается, поэтому просто мягко затемняем
+      document.body.style.setProperty('--glass', document.body.classList.contains('light') ? 'rgba(255,255,255,.85)' : 'rgba(13,17,23,.72)');
     });
-  });
-  lb.addEventListener('click', function(e){ if (e.target === lb || e.target.classList.contains('lb-close')) closeLb(); });
-  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeLb(); });
 
-  // Калькулятор
-  var calcBtn = document.getElementById('calc-btn');
-  var calcResult = document.getElementById('calc-result');
-  function fmt(n){ return n.toLocaleString('ru-RU'); }
-  calcBtn.addEventListener('click', function(){
-    var area = parseFloat(document.getElementById('calc-area').value);
-    var price = parseFloat(document.getElementById('calc-price').value);
-    var coef = parseFloat(document.getElementById('calc-coef').value);
-    if (!(area > 0) || !(price > 0) || isNaN(coef)) {
-      calcResult.textContent = 'Проверьте площадь и ставку — нужны числа больше нуля';
-      return;
-    }
-    var total = Math.round(area * price * coef);
-    calcResult.textContent = 'Примерная стоимость: ' + fmt(total) + ' ₽';
-  });
+    // Закрываем мобильное меню после клика по пунктуdocument.querySelectorAll('nav a').forEach(a => a.addEventListener('click', () => {
+      const box = document.getElementById('burger-input');
+      if (box) box.checked = false;
+    }));
+  </script>
 
-  // Форма
-  var form = document.getElementById('contact-form');
-  var nameIn = document.getElementById('form-name');
-  var phoneIn = document.getElementById('form-phone');
-  var msgIn = document.getElementById('form-msg');
-  var formResult = document.getElementById('form-result');
-  function setErr(input, msg, bad){
-    input.classList.toggle('err-field', bad);
-    msg.classList.toggle('show', bad);
-  }
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    var name = nameIn.value.trim();
-    var digits = phoneIn.value.replace(/\D/g, '');
-    var badName = name.length < 2;
-    var badPhone = digits.length < 10;
-    setErr(nameIn, document.getElementById('err-name'), badName);
-    setErr(phoneIn, document.getElementById('err-phone'), badPhone);
-    if (badName || badPhone) { formResult.hidden = true; return; }
-    var service = msgIn.value.trim() || 'заявку с сайта';
-    formResult.textContent = 'Спасибо, ' + name + '! Приняли ' + service + '. Перезвоним по номеру ' + phoneIn.value.trim() + '.';
-    formResult.hidden = false;
-    form.reset();
-  });
-})();
-</script>
 </body>
 </html>

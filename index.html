@@ -25,6 +25,81 @@ header .logo {
   font-weight: 800;}header .logo span {
   color: #ff8c00 !important;
   -webkit-text-fill-color: #ff8c00 !important;}
+ /*=====ТИПОГРАФИЯ САЙТА=====*/
+ body {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  letter-spacing: 0.2px;
+  color: #eef0f4;
+}
+
+h1, h2, h3 {
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  line-height: 1.25;
+  margin-bottom: 16px;
+}
+
+h1 {
+  font-size: clamp(1.9rem, 5vw, 3.2rem);
+  text-transform: none;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  border-bottom: 2px solid #ff8c00;
+  display: inline-block;
+  padding-bottom: 6px;
+}
+
+h3 {
+  font-size: 1.2rem;
+  color: #ffffff;
+}
+
+p, li {
+  font-size: 1.05rem;
+  color: #eef0f4;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+  margin-bottom: 10px;
+}
+
+section {
+  padding: 48px 20px;
+}
+
+a {
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #ff8c00;
+}
+
+button, .btn, input[type="submit"] {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  padding: 12px 26px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* Цифры-счётчики крупнее и ярче */
+.stats b, .stat b {
+  font-size: 2.4rem;
+  color: #ff8c00;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+/* Подписи под счётчиками */
+.stats span, .stat span {
+  font-size: 0.95rem;
+  letter-spacing: 0.6px;
+  color: #eef0f4;
+}
  <style>
  .gallery img{width: 100%; max-width: 400px; height:260px; object-fit:cover; border-radius: 12px;} <style>
 :root { --accent:#ff8c00; --accent2:#ffb84d; --text:#f2f2f5; --muted:#c3c9d4; --glass:rgba(13,17,23,.72); --glass2:rgba(13,17,23,.5); }

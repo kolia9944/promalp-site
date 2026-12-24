@@ -96,6 +96,25 @@ a:hover {color: #ff8c00;}
 img {max-width: 100% !important;
   height: auto !important;
   display: block;}
+ /* 1. Тёмный фон всей страницы — фото больше не просвечивает под текстом */
+body {
+  background-color: #0a0d12 !important;
+  background-image: none !important;
+}
+
+/* 2. Каждая смысловая часть — на плотной тёмной плашке */
+section, .services, .how, .about, .gallery, .contacts {
+  background: #0a0d12;
+  padding: 40px 20px;
+}
+
+/* 3. Любая фотография — аккуратной карточкой, а не на весь экран */
+img {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+}
  <style>
  .gallery img{width: 100%; max-width: 400px; height:260px; object-fit:cover; border-radius: 12px;} <style>
 :root { --accent:#ff8c00; --accent2:#ffb84d; --text:#f2f2f5; --muted:#c3c9d4; --glass:rgba(13,17,23,.72); --glass2:rgba(13,17,23,.5); }

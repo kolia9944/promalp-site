@@ -260,13 +260,26 @@ footer { border-top:1px solid #1c222c; padding:30px 20px; text-align:center; col
 <footer>
   ПромАльп — промышленный альпинизм · Санкт-Петербург · <a href="tel:+79151292951">+7 (915) 129-29-51</a>
 </footer>
-
 <script>
 function otpravit(){
-  document.getElementById('forma').style.display='none';
-  document.getElementById('okno').style.display='block';
+  var name   = document.getElementById('name').value;
+  var phone  = document.getElementById('phone').value;
+  var usluga = document.getElementById('usluga').value;
+  var msg    = document.getElementById('msg').value;
+
+  var text = '🔔 Заявка с сайта ПромАльп\n'
+           + 'Имя: ' + name + '\n'
+           + 'Телефон: ' + phone + '\n'
+           + 'Услуга: ' + usluga;
+  if (msg) text += '\nСообщение: ' + msg;
+
+  window.open('https://t.me/+79151292951?text=' + encodeURIComponent(text), '_blank');
+
+  document.getElementById('forma').style.display = 'none';
+  document.getElementById('okno').style.display = 'block';
 }
 </script>
+
 
 </body>
 </html>
